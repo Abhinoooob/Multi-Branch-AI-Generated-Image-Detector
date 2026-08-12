@@ -1,0 +1,15 @@
+MST/checkpoints/
+MST/**/checkpoints/
+
+*.pth
+*.pt
+*.ckpt
+
+MST/outputs/
+MST/results/
+MST/runs/
+MST/logs/
+
+MST/data/
+MST/dataset/
+MST/datasets/
