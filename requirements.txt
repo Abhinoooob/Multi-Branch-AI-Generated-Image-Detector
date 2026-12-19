@@ -1,0 +1,10 @@
+# PyTorch is installed separately (see README):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126   (GPU)
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu     (CPU only)
+numpy
+pillow
+scikit-learn
+matplotlib
+datasets
+transformers==5.27.1
+pytest

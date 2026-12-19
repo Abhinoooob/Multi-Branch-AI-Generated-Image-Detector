@@ -1,0 +1,70 @@
+{
+  "args": {
+    "data": "Rajarshi-Roy-research/Defactify_Image_Dataset",
+    "n_train": 2000,
+    "n_val": 500,
+    "n_test": 1000,
+    "crop": 384,
+    "short_side": 384,
+    "batch": 8,
+    "workers": 2,
+    "epochs": 60,
+    "seed": 42,
+    "out": "sam_out",
+    "perturb": [],
+    "random_init": false,
+    "jpeg_align": true
+  },
+  "size_only_auroc": 0.994,
+  "rgb": {
+    "clean": {
+      "acc": 0.8555,
+      "bal_acc": 0.8555,
+      "f1": 0.8359,
+      "auroc": 0.9687,
+      "correct_by_source": {
+        "0": 0.975,
+        "1": 0.694,
+        "2": 0.841,
+        "3": 0.72,
+        "4": 0.749,
+        "5": 0.677
+      }
+    },
+    "threshold": 0.6675740480422974
+  },
+  "residual": {
+    "clean": {
+      "acc": 0.8795,
+      "bal_acc": 0.8795,
+      "f1": 0.8717,
+      "auroc": 0.961,
+      "correct_by_source": {
+        "0": 0.94,
+        "1": 0.755,
+        "2": 0.836,
+        "3": 0.762,
+        "4": 0.879,
+        "5": 0.866
+      }
+    },
+    "threshold": 0.5443915128707886
+  },
+  "both": {
+    "clean": {
+      "acc": 0.8735,
+      "bal_acc": 0.8735,
+      "f1": 0.8608,
+      "auroc": 0.9691,
+      "correct_by_source": {
+        "0": 0.965,
+        "1": 0.755,
+        "2": 0.873,
+        "3": 0.785,
+        "4": 0.758,
+        "5": 0.742
+      }
+    },
+    "threshold": 0.32830241322517395
+  }
+}
