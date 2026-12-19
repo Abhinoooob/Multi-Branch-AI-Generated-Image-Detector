@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Branch 2 — SAM 2 boundary tokens
 
 Branch 2 of the **Multi-Branch AI-Generated Image Detector** (BE project, Khwopa College of Engineering, TU).
@@ -146,6 +145,3 @@ image rows from all three branches.
 * Do not commit `.pt` / `.npz` / `sam_out/` (git-ignored). Small result JSON / markdown go in `results/`.
 * Changing preprocessing changes the cache key (`feat_*_c<crop>_..._ss<short>.npz`), so old caches stay valid.
 * No licence has been chosen yet; add one before making the repo public.
-=======
-# ai-image-detection-SAM
->>>>>>> origin/feature/sam-boundary-branch
