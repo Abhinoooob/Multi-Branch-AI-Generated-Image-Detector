@@ -1,13 +1,18 @@
-@"
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+.vscode/
 *.pt
 *.pth
+*.ckpt
 *.npz
 data/
+outputs/
+runs/
 sam_out/
 sam_quick/
-"@ | Set-Content -Encoding ascii .gitignore
+fusion_out/
+checkpoints/

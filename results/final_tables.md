@@ -1,10 +1,10 @@
-### Main result (5 seeds, test set, mean ± std)
+### Main result (5 seeds, test set, mean Â± std)
 
 | Input | Balanced acc | F1 | AUROC |
 |---|---|---|---|
-| rgb | 0.845 ± 0.006 | 0.822 ± 0.008 | 0.967 ± 0.003 |
-| residual | 0.880 ± 0.007 | 0.871 ± 0.009 | 0.964 ± 0.002 |
-| both | 0.851 ± 0.017 | 0.831 ± 0.023 | 0.967 ± 0.004 |
+| rgb | 0.845 Â± 0.006 | 0.822 Â± 0.008 | 0.967 Â± 0.003 |
+| residual | 0.880 Â± 0.007 | 0.871 Â± 0.009 | 0.964 Â± 0.002 |
+| both | 0.851 Â± 0.017 | 0.831 Â± 0.023 | 0.967 Â± 0.004 |
 
 ### Leave-one-generator-out (AUROC on the generator never seen in training)
 

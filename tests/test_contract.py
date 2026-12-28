@@ -1,4 +1,4 @@
-"""Contract tests: things docs/INTERFACE.md promises to the fusion team but test_pipeline.py does not check.
+"""Contract tests: things docs/branch2/INTERFACE.md promises to the fusion team but test_pipeline.py does not check.
 
 * deterministic: same image -> same tokens
 * image path == cache path: tokens from `from_pil` equal the tokens built from cached features

@@ -26,7 +26,7 @@ branch can be measured on its own. `visualize.py` draws SAM 2 masks purely as a 
 | Unseen generator (leave-one-out, mean of 5) | RGB / residual / both | – | 0.898 / 0.895 / **0.905** |
 | Untrained SAM 2 control (1 seed) | RGB / residual / both | 0.772 / 0.796 / 0.792 | 0.848 / 0.877 / 0.894 |
 
-Read [`docs/RESULTS.md`](docs/RESULTS.md) before quoting any number. The main caveats:
+Read [`docs/branch2/RESULTS.md`](../../docs/branch2/RESULTS.md) before quoting any number. The main caveats:
 * Defactify only, one sampled split, 2,000 test images (about ±1 point of noise).
 * Image **size alone predicts the label with AUROC 0.994** in Defactify, because each generator saves a fixed
   size. Every result here uses the same-scale protocol, and the native-pixel ablation shows why it is needed
@@ -88,7 +88,7 @@ Copy the small JSON/markdown results you want to keep into `results/`.
 
 ## Using the tokens
 
-Fusion teammates: read [`docs/INTERFACE.md`](docs/INTERFACE.md) (shapes, order, alignment, open decisions). In code:
+Fusion teammates: read [`docs/branch2/INTERFACE.md`](../../docs/branch2/INTERFACE.md) (shapes, order, alignment, open decisions). In code:
 
 ```python
 import numpy as np
