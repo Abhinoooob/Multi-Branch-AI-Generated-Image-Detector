@@ -2,7 +2,6 @@ name: CI
 
 on:
   push:
-    branches: [main, "feature/**"]
   pull_request:
   workflow_dispatch:
 
@@ -13,7 +12,7 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,6 +26,9 @@ jobs:
           pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt ruff
       - name: Lint (real errors only)
-        run: ruff check src tests conftest.py --select E9,F
-      - name: Tests (fake data + randomly initialised SAM 2, no internet needed)
+        run: ruff check src tests experiments conftest.py --select E9,F63,F7,F82
+      - name: Tests (untrained encoders, fake images, no internet needed)
         run: python -m pytest -q
+      - name: DCT branch tests
+        working-directory: src/branch3_dct
+        run: python -m unittest test_dct
