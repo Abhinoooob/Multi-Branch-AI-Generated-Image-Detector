@@ -20,7 +20,7 @@ def test_scripts_start(script):
     assert r.returncode == 0, r.stderr
 
 
-def test_spectrum_is_standardised_and_ignores_uniform_brightness():
+def test_spectrum_is_standardised():
     g = torch.rand(1, 64, 64)
     img = Image.fromarray((g[0].numpy() * 200 + 20).astype("uint8")).convert("RGB")
     s = SpectrumPreprocessor()(img)
