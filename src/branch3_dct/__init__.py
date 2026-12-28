@@ -6,4 +6,4 @@ That keeps `python train.py` working from inside the folder and `import src.bran
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.append(str(Path(__file__).resolve().parent))
