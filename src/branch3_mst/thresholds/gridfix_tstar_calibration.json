@@ -1,0 +1,26 @@
+{
+  "architecture_version": "mst-gridfix-v2",
+  "dataset": "ponaekj/artifact-mini",
+  "calibration_real_count": 900,
+  "calibration_ai_count": 900,
+  "score_direction": "lower_is_ai",
+  "decision_rule": "AI if SRS <= T*; Real if SRS > T*",
+  "selection_objective": "maximum balanced accuracy / maximum Youden J",
+  "tstar": 0.40726859867572784,
+  "calibration_metrics": {
+    "threshold": 0.40726859867572784,
+    "decision_rule": "AI if SRS <= threshold; Real if SRS > threshold",
+    "accuracy": 0.6616666666666666,
+    "balanced_accuracy": 0.6616666666666666,
+    "precision": 0.6614872364039955,
+    "recall": 0.6622222222222223,
+    "specificity": 0.6611111111111111,
+    "f1": 0.6618545252637423,
+    "tp": 596,
+    "tn": 595,
+    "fp": 305,
+    "fn": 304,
+    "youden_j": 0.32333333333333325
+  },
+  "important_note": "T* was selected only from the calibration split. Held-out Real-only and AI-only test images were not used."
+}
