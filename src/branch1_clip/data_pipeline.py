@@ -79,7 +79,7 @@ class PipelineConfig:
     makes the pipeline easy to unit test and reuse from notebooks."""
 
     # Root project layout
-    project_root: Path = Path(__file__).resolve().parent.parent
+    project_root: Path = Path(__file__).resolve().parents[2]
     data_dir: Path = project_root / "data"
     raw_sample_dir: Path = data_dir / "raw_sample"
     temp_dir: Path = data_dir / "_tmp_annotations"
